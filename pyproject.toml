@@ -8,7 +8,8 @@ version = "0.1.1"
 description = "AI Skill + MCP toolkit for agent-driven headless Blender modelling: parameter search, quantified scoring and self-iteration loops"
 readme = "README.md"
 requires-python = ">=3.10"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 authors = [{ name = "LUgABeEEE", email = "LUgABeEEE@users.noreply.github.com" }]
 keywords = ["blender", "headless", "3d-modeling", "mcp", "model-context-protocol", "ai-agent", "agent-tools", "tool-calling", "automation", "closed-loop", "optimization", "silhouette"]
 classifiers = [

@@ -5,7 +5,7 @@
 
 [![ci](https://github.com/LUgABeEEE/blender-automation-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/LUgABeEEE/blender-automation-skill/actions/workflows/ci.yml)
 [![pypi](https://img.shields.io/pypi/v/blender-automation-skill.svg)](https://pypi.org/project/blender-automation-skill/)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 [![mcp](https://img.shields.io/badge/MCP-ready-6f42c1.svg)](SKILL.md)
 
@@ -168,7 +168,7 @@ docs/            四篇指南 + 单文件 HTML 导览
 - **不做分布式**：串行是默认策略（一块 GPU / 一份内存）。要并行请自己在评估器外层做。
 - **不打包模型资产**：示例是程序化生成的，仓库里没有二进制模型。
 - **不做沙箱**：别用它执行不可信的 Blender 脚本，这类脚本请放进容器/VM。
-- **不依赖 GPL 代码**：只调用 Blender 可执行文件；本项目代码为 MIT。
+- **不依赖 GPL 代码**：只调用 Blender 可执行文件；本项目代码为 MIT + NO CLAUDE License (MITNC-1.0)。
 
 ## 文档
 
@@ -186,4 +186,4 @@ docs/            四篇指南 + 单文件 HTML 导览
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 LUgABeEEE
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 LUgABeEEE
