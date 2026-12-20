@@ -1,7 +1,7 @@
 ---
 name: blender-automation-skill
 description: Drive headless Blender modelling from any agent — parameter search, quantified silhouette scoring and self-iteration loops over MCP or CLI. Use when a task needs repeated render/evaluate/optimise cycles on 3D models instead of hand-tuning in the Blender GUI.
-license: MIT
+license: LicenseRef-MITNC-1.0
 ---
 
 # blender-automation-skill
